@@ -23,9 +23,7 @@ I'm a Full-Stack Developer building AI-powered software, workflow automation sys
 <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://github.com/davidkakov111/davidkakov111/blob/25275ae6d6f44d433f0212ad2e03fd32b5095f91/react.png" width="36" height="36" alt="React" /></a>
 <a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" width="36" height="36" alt="NextJs" /></a>
 <a href="https://angular.dev/" target="_blank" rel="noreferrer"><img src="https://github.com/davidkakov111/davidkakov111/blob/cf84b3eb1c0af220d185b65ec5f21d9e42ae6d43/ang.png" width="36" height="36" alt="Angular" /></a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src=""
-                                                                        
-width="36" height="36" alt="Docker" /></a>
+<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://github.com/davidkakov111/davidkakov111/blob/26a71e13eaf244525de1f87cf8261d08c0d78d6e/docker.webp" width="36" height="36" alt="Docker" /></a>
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
 <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
 <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://github.com/davidkakov111/davidkakov111/blob/25275ae6d6f44d433f0212ad2e03fd32b5095f91/mysql.png" width="36" height="36" alt="MySQL" /></a>
