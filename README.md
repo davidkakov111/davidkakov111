@@ -31,4 +31,5 @@ I'm a Full-Stack Developer working primarily within the TypeScript ecosystem. My
 <a href="https://en.wikipedia.org/wiki/Artificial_intelligence" target="_blank" rel="noreferrer"><img src="https://github.com/davidkakov111/davidkakov111/blob/bdf445f33495a6aa13871c2e8dae8e87e87baa4d/ai.png" width="36" height="36" alt="AI" /></a>  
 <a href="#" target="_blank" rel="noreferrer"><img src="https://github.com/davidkakov111/davidkakov111/blob/369d219c32c2ed6b862529257af917b983a79209/download-removebg-preview.png" width="40" height="36" alt="FullStack"/></a>
 <a href="#" target="_blank" rel="noreferrer"><img src="https://github.com/davidkakov111/davidkakov111/blob/2191eeb84a83978935bff54c588f293fabafd5a7/web3-icon.webp" width="36" height="36" alt="Web3"/></a>
+<a href="https://www.esa.int/" target="_blank" rel="noreferrer"><img src="https://github.com/davidkakov111/davidkakov111/blob/876da1f2dba54054cdf94c4b8783975f6c160061/esa.png" width="36" height="36" alt="European Sapce Agency"/></a>
 </p>
