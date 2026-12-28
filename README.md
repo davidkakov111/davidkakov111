@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 About me:    
 -------------------------------------------  
 
-I'm a Full-Stack Developer working primarily within the TypeScript ecosystem. My experience spans the software development lifecycle, with projects in the space industry and commercial applications across areas such as SaaS, Web3, and AI.
+I'm a Full-Stack Developer working primarily within the TypeScript ecosystem. My experience spans the software development lifecycle, with projects in the space industry and commercial applications across areas such as SaaS, Web3, and AI. I bring the quality discipline of space projects to all my work.
  
 ### 🔧 What I'm up to:   
 - 🚀 Building full-stack software for commercial and space industry applications
