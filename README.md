@@ -4,13 +4,13 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 About me:    
 -------------------------------------------  
 
-I'm a Full-Stack Developer building AI-powered software, workflow automation systems, and scalable web applications within the TypeScript ecosystem. I enjoy solving complex engineering problems and turning manual business processes into efficient software solutions. 
+I'm a Full-Stack Developer working primarily within the TypeScript ecosystem. My experience spans the software development lifecycle, with projects in the space industry and commercial applications across areas such as SaaS, Web3, and AI.
  
 ### 🔧 What I'm up to:   
-- 🚀 Building AI-powered and full-stack software for commercial and space industry applications
-- 🧠 Recent personal projects include AI-powered applications, workflow automation, and Web3 platforms
+- 🚀 Building full-stack software for commercial and space industry applications
+- 🧠 Recently built space, AI, automation and Web3 apps
 - 📌 Most of my daily work is on GitLab (GitHub history is not complete)
-- 🤝 Open to collaboration as an employee, freelancer, or contractor on interesting and impactful projects
+- 🤝 Open to opportunities as a contractor, freelancer, or employee
 - 🖥️ [Portfolio](https://davidkovacs.vercel.app) — showcases my experiences, projects, and links to live demos
 - ✉️ [Contact me](mailto:kovacs.cs.david@gmail.com) if you’d like to work together
 
