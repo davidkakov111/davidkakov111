@@ -9,7 +9,7 @@ I'm a Full-Stack Developer working primarily within the TypeScript ecosystem. My
 ### 🔧 What I'm up to:   
 - 🚀 Building full-stack software for commercial and space industry applications
 - 🧠 Recently built space, AI, automation and Web3 apps
-- 📌 Most of my daily work is on GitLab (GitHub history is not complete)
+- 📌 Most of my daily work is on GitLab (GitHub history is not complete) 
 - 🤝 Open to opportunities as a contractor, freelancer, or employee
 - 🖥️ [Portfolio](https://davidkovacs.vercel.app) — showcases my experiences, projects, and links to live demos
 - ✉️ [Contact me](mailto:kovacs.cs.david@gmail.com) if you’d like to work together
